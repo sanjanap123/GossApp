@@ -1,6 +1,6 @@
-# Gossap - Real-Time Chat Application
+# GossApp - Real-Time Chat Application
 
-Gossap is a real-time chat application built using the MERN stack. It allows users to communicate instantly through one-to-one and group chats with secure authentication and online user tracking.
+GossApp is a real-time chat application built using the MERN stack. It allows users to communicate instantly through one-to-one and group chats with secure authentication and online user tracking.
 
 ## Features
 
